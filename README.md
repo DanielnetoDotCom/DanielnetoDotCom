@@ -35,3 +35,6 @@ I value clear interfaces between components, small reviewable changes, regressio
 Based in Brazil, interested in **international Senior/Lead Full-Stack and Backend engineering opportunities**, as well as focused development and integration engagements.
 
 For my experience and contact details, visit [danielneto.com](https://danielneto.com/) or connect on [LinkedIn](https://www.linkedin.com/in/danielsantosneto/).
+
+<sub>Christian · “For God so loved the world, that he gave his only begotten Son, that whoever believes in him should not perish, but have everlasting life.” — John 3:16</sub>
+
